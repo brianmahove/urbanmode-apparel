@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanMode Apparel | Modern Urban Fashion</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">Urban<span>Mode</span></div>
+            <nav>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#new-arrivals">New Arrivals</a></li>
+                    <li><a href="#collections">Collections</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <a href="#" id="search-btn"><i class="fas fa-search"></i></a>
+                <a href="#" id="user-btn"><i class="fas fa-user"></i></a>
+                <a href="#" id="wishlist-btn"><i class="fas fa-heart"></i></a>
+                <a href="#" id="cart-btn"><i class="fas fa-shopping-bag"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Elevate Your Urban Style</h1>
+            <p>Discover our premium collection of modern urban apparel designed for the contemporary lifestyle.</p>
+            <a href="#shop" class="btn btn-outline">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Product Filters -->
+    <section class="filters-section">
+        <div class="container">
+            <h2>Find Your Style</h2>
+            <div class="filters-container">
+                <div class="filter-group">
+                    <h3>Gender</h3>
+                    <div class="filter-options">
+                        <div class="filter-option active" data-filter="gender" data-value="all">All</div>
+                        <div class="filter-option" data-filter="gender" data-value="men">Men</div>
+                        <div class="filter-option" data-filter="gender" data-value="women">Women</div>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <h3>Size</h3>
+                    <div class="filter-options">
+                        <div class="filter-option active" data-filter="size" data-value="all">All</div>
+                        <div class="filter-option" data-filter="size" data-value="s">S</div>
+                        <div class="filter-option" data-filter="size" data-value="m">M</div>
+                        <div class="filter-option" data-filter="size" data-value="l">L</div>
+                        <div class="filter-option" data-filter="size" data-value="xl">XL</div>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <h3>Color</h3>
+                    <div class="filter-options">
+                        <div class="filter-option active" data-filter="color" data-value="all">All</div>
+                        <div class="filter-option" data-filter="color" data-value="black">Black</div>
+                        <div class="filter-option" data-filter="color" data-value="white">White</div>
+                        <div class="filter-option" data-filter="color" data-value="gray">Gray</div>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <h3>Price</h3>
+                    <input type="range" min="0" max="200" value="200" class="price-range">
+                    <div class="price-display">$0 - $200</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section" id="shop">
+        <div class="container">
+            <h2 class="section-title">Featured Collection</h2>
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals Section -->
+    <section class="new-arrivals-section" id="new-arrivals">
+        <div class="container">
+            <h2 class="section-title">New Arrivals</h2>
+            <div class="products-grid" id="new-arrivals-grid">
+                <!-- New arrival products will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section class="collections-section" id="collections">
+        <div class="container">
+            <h2 class="section-title">Our Collections</h2>
+            <div class="collections-grid">
+                <div class="collection-card">
+                    <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1472&q=80" alt="Men's Collection" class="collection-image">
+                    <div class="collection-info">
+                        <h3>Men's Collection</h3>
+                        <p>Modern urban wear for the contemporary man</p>
+                        <a href="#" class="btn btn-outline" data-collection="men">Shop Now</a>
+                    </div>
+                </div>
+                <div class="collection-card">
+                    <img src="https://images.unsplash.com/photo-1534452203293-494d7ddbf7e0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Women's Collection" class="collection-image">
+                    <div class="collection-info">
+                        <h3>Women's Collection</h3>
+                        <p>Elegant and stylish urban fashion</p>
+                        <a href="#" class="btn btn-outline" data-collection="women">Shop Now</a>
+                    </div>
+                </div>
+                <div class="collection-card">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Accessories" class="collection-image">
+                    <div class="collection-info">
+                        <h3>Accessories</h3>
+                        <p>Complete your look with our accessories</p>
+                        <a href="#" class="btn btn-outline" data-collection="accessories">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Free Shipping</h3>
+                    <p>Free shipping on all orders over $100</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-undo-alt"></i>
+                    </div>
+                    <h3>30-Day Returns</h3>
+                    <p>Not satisfied? Return within 30 days</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>Secure Payment</h3>
+                    <p>Your payment information is safe with us</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>We're here to help you anytime</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About UrbanMode</h2>
+                    <p>Founded in 2023, UrbanMode Apparel emerged from a simple vision: to create urban fashion that blends minimalist design with uncompromising quality.</p>
+                    <p>We believe that what you wear should reflect who you are – confident, modern, and always authentic. Our collections are carefully curated to provide versatile pieces that transition seamlessly from day to night, from work to weekend.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>5000+</h3>
+                            <p>Happy Customers</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>Designer Collaborations</p>
+                        </div>
+                        <div class="stat">
+                            <h3>100%</h3>
+                            <p>Sustainable Materials</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="UrbanMode Store">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Visit Our Store</h3>
+                            <p>123 Urban Street<br>Fashion District<br>New York, NY 10001</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Call Us</h3>
+                            <p>+1 (555) 123-4567<br>Mon-Fri: 9AM-6PM EST</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email Us</h3>
+                            <p>hello@urbanmode.com<br>support@urbanmode.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Store Hours</h3>
+                            <p>Monday - Friday: 10AM-8PM<br>Saturday - Sunday: 11AM-6PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="contact-name">Full Name</label>
+                            <input type="text" id="contact-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Email Address</label>
+                            <input type="email" id="contact-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject">Subject</label>
+                            <input type="text" id="contact-subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>UrbanMode</h3>
+                    <p>Elevating urban fashion with premium quality and minimalist design since 2023.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Shop</h3>
+                    <ul>
+                        <li><a href="#new-arrivals">New Arrivals</a></li>
+                        <li><a href="#" data-collection="men">Men's Collection</a></li>
+                        <li><a href="#" data-collection="women">Women's Collection</a></li>
+                        <li><a href="#" data-collection="accessories">Accessories</a></li>
+                        <li><a href="#shop">Sale</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to get updates on new arrivals and special offers.</p>
+                    <form class="newsletter-form" id="footer-newsletter">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 UrbanMode Apparel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal" id="login-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Login to Your Account</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required>
+                </div>
+                <div class="login-options">
+                    <div>
+                        <input type="checkbox" id="remember">
+                        <label for="remember">Remember me</label>
+                    </div>
+                    <a href="#">Forgot password?</a>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Login</button>
+            </form>
+            <p style="text-align: center; margin-top: 15px;">Don't have an account? <a href="#" id="signup-link">Sign up</a></p>
+        </div>
+    </div>
+
+    <!-- Newsletter Popup -->
+    <div class="modal" id="newsletter-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Join Our Community</h2>
+            <p>Subscribe to our newsletter and get 10% off your first order!</p>
+            <form class="newsletter-form" id="popup-newsletter">
+                <div class="form-group">
+                    <input type="email" placeholder="Your email address" required style="border-radius: var(--border-radius);">
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Subscribe</button>
+            </form>
+            <p style="text-align: center; margin-top: 15px; font-size: 0.9rem;">By subscribing, you agree to our Privacy Policy</p>
+        </div>
+    </div>
+
+    <script src="js/products.js"></script>
+    <script src="js/filters.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
